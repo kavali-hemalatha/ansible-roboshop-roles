@@ -1,0 +1,11 @@
+ansible_user: ec2-user
+ansible_password: DevOps321
+MONGODB_HOST: mongodb-dev.daws-hemalatha.online
+CATALOGUE_HOST: catalogue-dev.daws-hemalatha.online
+REDIS_HOST: redis-dev.daws-hemalatha.online
+USER_HOST: user-dev.daws-hemalatha.online
+CART_HOST: cart-dev.daws-hemalatha.online
+MYSQL_HOST: mysql-dev.daws-hemalatha.online
+SHIPPING_HOST: shipping-dev.daws-hemalatha.online
+RABBITMQ_HOST: rabbitmq-dev.daws-hemalatha.online
+PAYMENT_HOST: payment-dev.daws-hemalatha.online

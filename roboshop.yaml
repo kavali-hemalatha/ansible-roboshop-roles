@@ -1,0 +1,5 @@
+- name: " install and configure {{ component }} server"
+  hosts: {{ component }}
+  become: yes
+  roles:
+    - "{{ component }}"
